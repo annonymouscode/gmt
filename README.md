@@ -1,13 +1,9 @@
-# Gated Marginal Transport (GMT)
 
-Code for the anonymous CVPR 2027 submission
-**When All Classes Compete: Base-Class Bias in Prompt-Tuned CLIP and a Gated, Label-Free Correction**.
-
-## The problem in one figure
+## When All Classes Compete: Base-Class Bias in Prompt-Tuned CLIP and a Gated, Label-Free Correction.
 
 Prompt learning adapts CLIP to a few labelled *base* classes, and the base-to-novel benchmark checks that the model still recognises unseen *novel* classes.
-The benchmark scores base and novel images against **separate** label sets, so the model is told which group every image comes from.
-A deployed model is not told this: every image competes against **all** classes.
+The benchmark scores base and novel images against separate label sets, so the model is told which group every image comes from.
+A deployed model is not told this: every image competes against all classes.
 
 ![Standard protocol vs joint label set](assets/fig1_teaser.png)
 
