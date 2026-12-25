@@ -20,7 +20,7 @@ What this looks like on single images: the standard protocol (novel classes only
 
 ![One image, three protocols](assets/fig_story.png)
 
-## The method
+## Gated Marginal Transport
 
 ![Gated Marginal Transport](assets/arch.png)
 
